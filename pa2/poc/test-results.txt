@@ -1,0 +1,18 @@
+test_bad_date (test_parser.ParserTests.test_bad_date) ... ok
+test_batch_rejection (test_parser.ParserTests.test_batch_rejection) ... ok
+test_encrypted (test_parser.ParserTests.test_encrypted) ... ok
+test_exact_currency_totals (test_parser.ParserTests.test_exact_currency_totals) ... ok
+test_invalid_signature (test_parser.ParserTests.test_invalid_signature) ... ok
+test_missing_text (test_parser.ParserTests.test_missing_text) ... ok
+test_multipage_sources (test_parser.ParserTests.test_multipage_sources) ... ok
+test_non_pdf (test_parser.ParserTests.test_non_pdf) ... ok
+test_pdfplumber_matches_all_fields (test_parser.ParserTests.test_pdfplumber_matches_all_fields) ... ok
+test_pypdf_matches_all_fields (test_parser.ParserTests.test_pypdf_matches_all_fields) ... ok
+test_unknown_layout (test_parser.ParserTests.test_unknown_layout) ... ok
+test_unsupported_currency (test_parser.ParserTests.test_unsupported_currency) ... ok
+test_zero_amount (test_parser.ParserTests.test_zero_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.253s
+
+OK
