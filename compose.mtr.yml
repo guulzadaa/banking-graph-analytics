@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: finig
+      POSTGRES_USER: finig
+      POSTGRES_PASSWORD: ${FINIG_DB_PASSWORD:?Set a local FINIG_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - finig_mtr_data:/var/lib/postgresql/data
+volumes:
+  finig_mtr_data:
