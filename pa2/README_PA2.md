@@ -1,0 +1,2 @@
+# PA2 evidence
+Copy pa2/ into a NEW branch in the existing repository; retain root prototype/ and original diagrams/. Review docs and PoC, run tests, record actual issue/PR links, then merge and tag the exact commit pa2. PoC uses synthetic fixtures only. Actual screenshots included; production coding starts at MTR. Updated PA2 context/component SVG and PNG include Google sign-in. Retain original PlantUML baseline and review these revisions.

@@ -1,0 +1,2 @@
+# Evidence snapshot, 27 December 2026
+17 YouTrack issues: 15 Done, 2 Open. Gulzada Done BOA-1,4,5,7,9,11,13,14. Inabat Done BOA-3,6,8,10,12,15,17. BOA-16 assigned Inabat Open; BOA-2 unassigned Open. Root repo screenshot: 46 commits, 13 branches, 3 tags; latest shown 1c2f8b4. Diagram PR #6 and BOA-12 prototype commit label visible. These are workflow states, not independent acceptance proof. Add actual new PRs and commits when reviewed.

@@ -1,0 +1,15 @@
+PASS all 15 routes render
+PASS initial sample totals
+PASS duplicate decision changes total
+PASS transfer toggle changes gross totals
+PASS sample import is idempotent
+PASS period filter
+PASS manual create
+PASS manual edit
+PASS manual delete
+PASS chat calculation & evidence
+PASS graph supporting rows
+PASS USD account isolated by currency
+(node:16800) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+12 passed, 0 failed (mock DOM; not browser E2E)
